@@ -22,8 +22,8 @@ The goal is to develop a reliable and reproducible document intelligence workflo
 
 - **Language:** Python
 - **Dataset:** CUAD
-- **Document Parsing:** Docling, LlamaParse
-- **LLM Integration:** OpenAI / Anthropic API
+- **Document Parsing:** Docling
+- **LLM Integration:** OpenAI
 - **Structured Outputs:** Pydantic
 - **Database:** DuckDB
 - **API:** FastAPI
