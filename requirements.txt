@@ -1,0 +1,5 @@
+pandas
+docling
+pypdfium2
+openai
+pydantic
