@@ -1,4 +1,4 @@
-# Document-Intelligence-Pipeline
+# Contract-Document-Intelligence-Pipeline
 
 An end-to-end AI-powered document processing system designed to extract structured information from complex commercial contracts and convert unstructured PDF documents into validated JSON records.
 
